@@ -1,3 +1,4 @@
 Library lab test notes
 This file checks the GitHub upload.
 It describes the books table used in the SQL tasks.
+This sentence was added after the first upload.
